@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    background-color: rgb(34, 37, 48);
+    color: white;
+    text-align: left;
+    margin-left: 25%;
+}
+
+#main-title{
+    margin-top:  12%;
+    font-size: 2.5rem;
+}
+
+#password-container{
+    display: flex;
+    align-items: end;
+    gap: 10px;
+    justify-content: space-around;
+}
+
+#password-one{
+    min-width:170px;
+    max-width: 300px;
+    height: 30px;
+    border: none;
+    color: rgb(58, 223, 121);
+    background-color:rgb(54, 60, 82); 
+    border-radius: 8px;
+     padding: 10px 0 0 8px;
+     text-align: center;
+   
+    
+}
+
+#password-two{
+    margin-top: 30px;
+    min-width: 170px;
+     max-width: 300px;
+    height: 30px;
+    border: none;
+   color: rgb(58, 223, 121);
+    background-color:rgb(54, 60, 82);
+   border-radius: 8px;
+    padding: 10px 0 0 8px;
+    text-align: center;
+   
+}
+
+span{
+    color: rgb(58, 223, 121);
+}
+
+p{
+    color: rgb(212, 208, 208);
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+#generate-btn{
+    background-color:  rgb(58, 223, 121);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: bold;
+    text-shadow: 1px 1px 1px black;
+    margin-bottom: 40px;
+    margin-top: 30px;
+}
+
+#generate-btn:hover{
+    background-color: rgb(6, 58, 42);
+    cursor: pointer;
+    border: 2px solid  rgb(58, 223, 121);
+
+}
+
+#password-container{
+    border-top: 1px solid rgb(85, 83, 83);
+    width: 400px;
+    box-sizing: border-box;
+    
+}
+
+
+#copied-one{
+    color:  rgb(58, 223, 121);
+    font-size: 1rem;
+    /* display: block;
+     margin-right: 300px; */
+
+}
+
+#copies{
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+   
+    align-items: center;
+}
+
+#copied-two{
+    color:  rgb(58, 223, 121);
+    font-size: 1rem;
+    /* display: block;
+    margin-left: 300px; */
+  
+}
